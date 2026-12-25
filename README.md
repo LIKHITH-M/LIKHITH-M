@@ -134,10 +134,6 @@ I'm open to collaborating on:
 </a>
 <br><br>
 
-<a href="https://codolio.com/profile/parzival01">
-  <img src="https://img.shields.io/badge/Codolio-parzival01-6C63FF?style=for-the-badge" alt="Codolio profile link">
-</a>
-
 </td>
 
 </tr>
